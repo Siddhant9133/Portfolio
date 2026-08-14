@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F172A" />
+
+  <!-- ============ SEO ============ -->
+  <title>Siddhant Sharma — Frontend &amp; Shopify Developer</title>
+  <meta name="description" content="Siddhant Sharma is a frontend and Shopify developer building responsive, high-performance websites and custom Shopify storefronts with clean, maintainable code." />
+  <meta name="author" content="Siddhant Sharma" />
+  <meta name="keywords" content="Siddhant Sharma, frontend developer, Shopify developer, Shopify Liquid, React developer, web developer India, responsive web design" />
+  <link rel="canonical" href="https://siddhant9133.github.io/" />
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Siddhant Sharma — Frontend &amp; Shopify Developer" />
+  <meta property="og:description" content="Responsive, high-performance websites and Shopify storefronts, built with clean code and a focus on user experience." />
+  <meta property="og:url" content="https://siddhant9133.github.io/" />
+  <meta property="og:image" content="assets/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- ============ Icons ============ -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- ============ Fonts (preconnected for faster first paint) ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- ============ Styles ============ -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ============ Structured data for search engines ============ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Siddhant Sharma",
+    "jobTitle": "Frontend & Shopify Developer",
+    "email": "mailto:sharma.siddhant2504@gmail.com",
+    "telephone": "+91-7807800142",
+    "url": "https://siddhant9133.github.io/",
+    "sameAs": ["https://github.com/siddhant9133"],
+    "knowsAbout": ["HTML5", "CSS3", "JavaScript", "React", "Shopify", "Shopify Liquid", "Responsive Design"]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip link: first stop for keyboard and screen-reader users -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================
+       LOADING SCREEN
+       ============================================================ -->
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader__mark" aria-hidden="true">
+      <span class="loader__bracket">&lt;</span>
+      <span class="loader__initials">SS</span>
+      <span class="loader__bracket">/&gt;</span>
+    </div>
+    <div class="loader__bar" aria-hidden="true"><span></span></div>
+    <p class="loader__text">Loading portfolio</p>
+  </div>
+
+  <!-- Reading progress + custom cursor (desktop only, added by JS) -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="nav__logo" href="#home" aria-label="Siddhant Sharma — home">
+        <span class="nav__logo-dot" aria-hidden="true"></span>
+        Siddhant<span>Sharma</span>
+      </a>
+
+      <nav class="nav__menu" id="navMenu" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#experience">Experience</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="#contact">Hire me</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero" id="home">
+      <!-- Ambient background: pure CSS, GPU-friendly (transform/opacity only) -->
+      <div class="hero__ambience" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="grid-veil"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal">
+            <span class="pulse" aria-hidden="true"></span> Available for freelance &amp; full-time roles
+          </p>
+
+          <p class="hero__greeting reveal" data-delay="1">Hello, I’m</p>
+          <h1 class="hero__name reveal" data-delay="2">Siddhant Sharma</h1>
+
+          <h2 class="hero__role reveal" data-delay="3">
+            <span class="typed" id="typed" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span>
+            <span class="sr-only">Frontend Developer and Shopify Developer</span>
+          </h2>
+
+          <p class="hero__lede reveal" data-delay="4">
+            I build responsive, high-performance websites and Shopify stores with clean code,
+            modern UI, and exceptional user experiences.
+          </p>
+
+          <div class="hero__actions reveal" data-delay="5">
+            <a class="btn btn--primary" href="#projects">
+              View projects
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="assets/Siddhant_Sharma_Resume.pdf" download>
+              Download resume
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+            </a>
+          </div>
+
+          <ul class="hero__meta reveal" data-delay="6">
+            <li><strong>7+</strong> websites shipped</li>
+            <li><strong>2</strong> live client sites</li>
+            <li><strong>10</strong> technologies</li>
+          </ul>
+        </div>
+
+        <!-- Signature element: a code-editor panel that "writes itself" -->
+        <aside class="hero__visual reveal" data-delay="4" aria-hidden="true">
+          <div class="editor">
+            <div class="editor__bar">
+              <span class="editor__dot"></span><span class="editor__dot"></span><span class="editor__dot"></span>
+              <span class="editor__file">hero.liquid</span>
+            </div>
+            <pre class="editor__code"><code><span class="ln">1</span><span class="tag">&lt;section</span> <span class="attr">class</span>=<span class="str">"storefront"</span><span class="tag">&gt;</span>
+<span class="ln">2</span>  <span class="cmt">{% comment %} built for speed {% endcomment %}</span>
+<span class="ln">3</span>  <span class="tag">&lt;h1&gt;</span>{{ product.title }}<span class="tag">&lt;/h1&gt;</span>
+<span class="ln">4</span>  <span class="tag">&lt;p&gt;</span>{{ product.description }}<span class="tag">&lt;/p&gt;</span>
+<span class="ln">5</span>  <span class="tag">&lt;button</span> <span class="attr">data-cart</span><span class="tag">&gt;</span>Add to cart<span class="tag">&lt;/button&gt;</span>
+<span class="ln">6</span><span class="tag">&lt;/section&gt;</span>
+<span class="ln">7</span>
+<span class="ln">8</span><span class="kw">const</span> score = <span class="num">100</span>; <span class="cmt">// Lighthouse, mobile</span></code></pre>
+          </div>
+
+          <div class="chip chip--1">Shopify Liquid</div>
+          <div class="chip chip--2">Vanilla JS</div>
+          <div class="chip chip--3">Responsive</div>
+        </aside>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+         ============================================================ -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">About</p>
+          <h2 class="section__title">Ideas turned into clean, working websites</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal">
+            <p class="about__lead">
+              Hi, I’m Siddhant Sharma — a frontend and Shopify developer passionate about creating modern,
+              responsive, and user-friendly web experiences.
+            </p>
+            <p>
+              I enjoy transforming ideas into clean, functional websites using HTML, CSS, JavaScript, React,
+              and Shopify. My focus is on writing maintainable code, building intuitive interfaces, and
+              delivering high-quality digital products that load fast and feel effortless to use.
+            </p>
+            <p>
+              Right now I split my time between client work — where a site has to earn its keep — and
+              deepening my full-stack skills through structured training.
+            </p>
+
+            <ul class="about__facts">
+              <li><span>Based in</span> Mohali, Punjab</li>
+              <li><span>Works with</span> Startups, local businesses, agencies</li>
+              <li><span>Focus</span> Frontend engineering &amp; Shopify storefronts</li>
+            </ul>
+          </div>
+
+          <div class="about__stats">
+            <article class="stat reveal" data-delay="1"> 
+              <p class="stat__num"><span class="counter" data-target="12">0</span><span class="stat__suffix">mo</span></p>
+              <h3 class="stat__label">Hands-on experience</h3>
+              <p class="stat__note">Internship and full-stack training through 2026</p>
+            </article>
+            <article class="stat reveal" data-delay="2">
+              <p class="stat__num"><span class="counter" data-target="7">0</span><span class="stat__suffix">+</span></p>
+              <h3 class="stat__label">Projects shipped</h3>
+              <p class="stat__note">Personal builds plus two live client websites</p>
+            </article>
+            <article class="stat reveal" data-delay="3">
+              <p class="stat__num"><span class="counter" data-target="10">0</span></p>
+              <h3 class="stat__label">Technologies</h3>
+              <p class="stat__note">From semantic HTML to React and Shopify Liquid</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS
+         ============================================================ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Skills</p>
+          <h2 class="section__title">The toolkit I build with every day</h2>
+        </header>
+
+        <div class="skills">
+          <!-- Each card: icon + label, lifts on hover -->
+          <article class="skill reveal">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 3l1.6 17L12 22l6.4-2L20 3H4zm12 5H9l.2 2.5h6.6l-.6 6.6-3.2 1-3.2-1-.2-2.4h2.2l.1 1.2 1.1.4 1.1-.4.2-2.4H8.4L7.8 6h8.4L16 8z"/></svg>
+              </span>
+              <h3 class="skill__name">HTML5</h3>
+            </div>
+          </article>
+
+          <article class="skill reveal" data-delay="1">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 3l1.6 17L12 22l6.4-2L20 3H4zm12.2 5l-.2 2.4H9.2l.2 2.4h6.4l-.6 6.6-3.2 1-3.2-1-.2-2.4h2.2l.1 1.2 1.1.4 1.1-.4.2-2.3H8.2L7.6 8h8.6z"/></svg>
+              </span>
+              <h3 class="skill__name">CSS3</h3>
+            </div>
+          </article>
+
+          <article class="skill reveal" data-delay="2">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3V3zm9.6 14.6c.6 1.1 1.6 1.7 3 1.7 1.9 0 3.1-1 3.1-2.6 0-1.5-.9-2.2-2.4-2.8l-.5-.2c-.8-.3-1.1-.6-1.1-1.1 0-.4.3-.8.9-.8.5 0 .9.2 1.2.8l1.4-.9c-.6-1-1.4-1.4-2.6-1.4-1.6 0-2.6 1-2.6 2.4 0 1.4.8 2.1 2.1 2.6l.5.2c.9.4 1.4.6 1.4 1.2 0 .5-.5.9-1.2.9-.9 0-1.4-.5-1.8-1.1l-1.4.8zM7 17.3c.4.7 1.1 1 1.9 1 1.5 0 2.5-.9 2.5-2.7v-5.3H9.6v5.3c0 .8-.3 1-.8 1-.5 0-.7-.3-1-.8l-1.5.9z"/></svg>
+              </span>
+              <h3 class="skill__name">JavaScript</h3>
+            </div>
+          </article>
+
+          <article class="skill reveal" data-delay="3">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" fill="none" stroke="currentColor" stroke-width="1.4"/><ellipse cx="12" cy="12" rx="10" ry="4.2" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(120 12 12)"/></svg>
+              </span>
+              <h3 class="skill__name">React JS</h3>
+            </div>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M15.3 2.6c-.2 0-.4.1-.6.2-.3-.7-.9-1-1.4-1-2.3 0-3.6 2.9-4 4.4l-1.6.5c-.5.2-.5.2-.6.7L5 20.2 14.6 22l4.3-1-2.8-17c-.2-1.1-.5-1.4-.8-1.4zM13.3 5l-1 .3c0-.9-.2-1.6-.4-2 .6.2.9 1 1.4 1.7zm-1.9.6l-2 .6c.4-1.3 1-2.2 1.6-2.5.2.4.4 1.1.4 1.9zM10.5 12c-1.9-.5-2 .4-2 .6 0 1.4 3 1.8 3 4.4 0 1.7-1 2.9-2.6 2.9-1.8 0-2.7-1.1-2.7-1.1l.5-1.6s1 .8 1.8.8c.5 0 .7-.4.7-.7 0-1.9-2.4-2-2.4-4.3 0-1.7 1.2-3.4 4.2-3.4.9 0 1.4.2 1.4.2L10.5 12z"/></svg>
+              </span>
+              <h3 class="skill__name">Shopify</h3>
+            </div>
+          </article>
+
+          <article class="skill reveal" data-delay="1">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 4L3 12l5 8 1.7-1L5.4 12l4.3-7L8 4zm8 0l-1.7 1 4.3 7-4.3 7 1.7 1 5-8-5-8z"/></svg>
+              </span>
+              <h3 class="skill__name">Shopify Liquid</h3>
+            </div>
+          </article>
+
+          <article class="skill reveal" data-delay="2">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l9 5v8l-9 5-9-5V8l9-5zm0 2.3L5.5 9 12 12.6 18.5 9 12 5.3zM5 10.7v5l6 3.3v-5l-6-3.3zm14 0l-6 3.3v5l6-3.3v-5z"/></svg>
+              </span>
+              <h3 class="skill__name">Bootstrap</h3>
+            </div>
+          </article>
+
+          <article class="skill reveal" data-delay="3">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 9c.7-2.7 2.4-4 5-4 4 0 4.5 3 6.5 3.5 1.3.3 2.5-.2 3.5-1.5-.7 2.7-2.4 4-5 4-4 0-4.5-3-6.5-3.5C9.2 7.2 8 7.7 7 9zm-5 6c.7-2.7 2.4-4 5-4 4 0 4.5 3 6.5 3.5 1.3.3 2.5-.2 3.5-1.5-.7 2.7-2.4 4-5 4-4 0-4.5-3-6.5-3.5-1.3-.3-2.5.2-3.5 1.5z"/></svg>
+              </span>
+              <h3 class="skill__name">Tailwind CSS</h3>
+            </div>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 5h12v14H3V5zm2 2v10h8V7H5zm12 1h4v11h-4V8zm1.5 1.5v8h1v-8h-1z"/></svg>
+              </span>
+              <h3 class="skill__name">Responsive Design</h3>
+            </div>
+          </article>
+
+          <article class="skill reveal" data-delay="1">
+            <div class="skill__top">
+              <span class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 011 5.8v4.4a3 3 0 11-2 0V9.8A3 3 0 017 4zm10 0a3 3 0 011 5.8c-.2 3.3-1.6 4.6-4.6 5.4-1 .3-1.5.6-1.8 1.1A3 3 0 1111 16c.5-1.3 1.5-2 3-2.4 2.3-.6 2.9-1.2 3-3.8A3 3 0 0117 4z"/></svg>
+              </span>
+              <h3 class="skill__name">Git &amp; GitHub</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE
+         ============================================================ -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Experience</p>
+          <h2 class="section__title">Where I’ve learned the craft</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <article class="timeline__card">
+              <p class="timeline__date">April 2026 — June 2026</p>
+              <h3 class="timeline__role">Shopify Developer Intern</h3>
+              <p class="timeline__org">EcomForge</p>
+              <ul class="timeline__list">
+                <li>Developed Shopify storefronts from design to launch</li>
+                <li>Customized Shopify themes to match brand requirements</li>
+                <li>Worked hands-on with Shopify Liquid templating</li>
+                <li>Improved store responsiveness across mobile and tablet</li>
+                <li>Collaborated with designers to keep builds true to the mockups</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal" data-delay="1">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <article class="timeline__card">
+              <p class="timeline__date">January 2026 — July 2026</p>
+              <h3 class="timeline__role">Full Stack Web Development Trainee</h3>
+              <p class="timeline__org">Prernagati Technologies</p>
+              <ul class="timeline__list">
+                <li>HTML, CSS and modern JavaScript fundamentals</li>
+                <li>React component patterns and state management</li>
+                <li>Responsive, mobile-first layout techniques</li>
+                <li>Frontend best practices: accessibility, structure, performance</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS (personal + live client work, filterable)
+         ============================================================ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Work</p>
+          <h2 class="section__title">Projects and live client websites</h2>
+          <p class="section__sub">Two of these are running in production for paying clients. Filter to see either side of the work.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all" aria-pressed="true">All work</button>
+          <button class="filter" data-filter="client" aria-pressed="false">Client</button>
+          <button class="filter" data-filter="personal" aria-pressed="false">Personal</button>
+        </div>
+
+        <div class="projects" id="projectGrid">
+
+          <!-- ---------- Live client work: given a wider, elevated card ---------- -->
+          <article class="project project--feature" data-category="client">
+            <div class="project__media">
+              <img src="assets/projects/cloudview75.svg" alt="Cloud View 75 website homepage" loading="lazy" width="1600" height="1000" />
+              <span class="project__fallback" aria-hidden="true">Cloud View 75</span>
+            </div>
+            <div class="project__body">
+              <p class="project__flag">Live client project</p>
+              <h3 class="project__title">Cloud View 75</h3>
+              <p class="project__desc">
+                Official business website for a commercial property project — built to present spaces clearly
+                and turn visitors into enquiries.
+              </p>
+              <ul class="badges">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li>
+              </ul>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="https://cloudview75.com/" target="_blank" rel="noopener noreferrer">
+                  Visit site
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--feature" data-category="client">
+            <div class="project__media">
+              <img src="assets/projects/apnaadmin.svg" alt="Apna Admin website homepage" loading="lazy" width="1600" height="1000" />
+              <span class="project__fallback" aria-hidden="true">Apna Admin</span>
+            </div>
+            <div class="project__body">
+              <p class="project__flag">Live client project</p>
+              <h3 class="project__title">Apna Admin</h3>
+              <p class="project__desc">
+                Corporate website for a property management company, structured around their services and
+                built to stay easy to update.
+              </p>
+              <ul class="badges">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>UI Design</li>
+              </ul>
+              <div class="project__actions">
+                <a class="btn btn--primary btn--sm" href="https://www.apnaadmin.com/" target="_blank" rel="noopener noreferrer">
+                  Visit site
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- Personal projects ---------- -->
+          <article class="project" data-category="personal">
+            <div class="project__media">
+              <img src="assets/projects/detailing-mafia.svg" alt="The Detailing Mafia website" loading="lazy" width="1600" height="1000" />
+              <span class="project__fallback" aria-hidden="true">Detailing Mafia</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">The Detailing Mafia</h3>
+              <p class="project__desc">Business website for an automotive detailing brand, with service-led layout and bold visuals.</p>
+              <ul class="badges"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+              <div class="project__actions">
+                <a class="btn btn--ghost btn--sm" href="https://siddhant9133.github.io/The-Detaling-Mafia/" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <a class="btn btn--link btn--sm" href="https://github.com/siddhant9133/The-Detaling-Mafia" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="personal">
+            <div class="project__media">
+              <img src="assets/projects/adhyant.svg" alt="Adhyant Construction website" loading="lazy" width="1600" height="1000" />
+              <span class="project__fallback" aria-hidden="true">Adhyant</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Adhyant Construction</h3>
+              <p class="project__desc">Modern construction company website with a responsive layout and clear project showcase.</p>
+              <ul class="badges"><li>HTML5</li><li>CSS3</li><li>Responsive</li></ul>
+              <div class="project__actions">
+                <a class="btn btn--ghost btn--sm" href="https://siddhant9133.github.io/adhyant-construction/" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <a class="btn btn--link btn--sm" href="https://github.com/siddhant9133/adhyant-construction" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="personal">
+            <div class="project__media">
+              <img src="assets/projects/furniture.svg" alt="Furniture landing page" loading="lazy" width="1600" height="1000" />
+              <span class="project__fallback" aria-hidden="true">Furniture</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Furniture Website</h3>
+              <p class="project__desc">Responsive furniture landing page with a clean product grid and modern typography.</p>
+              <ul class="badges"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+              <div class="project__actions">
+                <a class="btn btn--ghost btn--sm" href="https://siddhant9133.github.io/furnature/" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <a class="btn btn--link btn--sm" href="https://github.com/siddhant9133/furnature" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="personal">
+            <div class="project__media">
+              <img src="assets/projects/basic-webpage.svg" alt="Responsive landing page project" loading="lazy" width="1600" height="1000" />
+              <span class="project__fallback" aria-hidden="true">Landing Page</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Basic Webpage</h3>
+              <p class="project__desc">Responsive landing page built from scratch to practise layout, spacing and interaction basics.</p> responsive landing pages built from scratches 
+              <ul class="badges"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+              <div class="project__actions">
+                <a class="btn btn--ghost btn--sm" href="https://siddhant9133.github.io/basicWebpage-using-html-css-js-/" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <a class="btn btn--link btn--sm" href="https://github.com/siddhant9133/basicWebpage-using-html-css-js-" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="personal">
+            <div class="project__media">
+              <img src="assets/projects/digital-clock.svg" alt="Digital clock project" loading="lazy" width="1600" height="1000" />
+              <span class="project__fallback" aria-hidden="true">Digital Clock</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Digital Clock</h3>
+              <p class="project__desc">Real-time digital clock built with JavaScript date handling and a minimal interface.</p>
+              <ul class="badges"><li>JavaScript</li><li>CSS3</li></ul>
+              <div class="project__actions">
+                <a class="btn btn--ghost btn--sm" href="https://siddhant9133.github.io/Digital-Clock/" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <a class="btn btn--link btn--sm" href="https://github.com/siddhant9133/Digital-Clock" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects__empty" id="projectsEmpty" hidden>No projects in this filter yet.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY HIRE ME
+         ============================================================ -->
+    <section class="section section--alt" id="why">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Why work with me</p>
+          <h2 class="section__title">What you get, on every project</h2>
+        </header>
+
+        <div class="values">
+          <article class="value reveal">
+            <span class="value__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
+            </span>
+            <h3 class="value__title">Clean code</h3>
+            <p class="value__text">Semantic, commented and organised, so the next developer — or future you — can pick it up without a guide.</p>
+          </article>
+
+          <article class="value reveal" data-delay="1">
+            <span class="value__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="13" height="16" rx="2"/><rect x="18" y="9" width="3" height="11" rx="1"/></svg>
+            </span>
+            <h3 class="value__title">Responsive design</h3>
+            <p class="value__text">Built mobile-first and tested across breakpoints, because most of your visitors arrive on a phone.</p>
+          </article>
+
+          <article class="value reveal" data-delay="2">
+            <span class="value__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+            </span>
+            <h3 class="value__title">Fast performance</h3>
+            <p class="value__text">Lazy-loaded images, animations on transform and opacity, and no heavyweight libraries carried along for the ride.</p>
+          </article>
+
+          <article class="value reveal" data-delay="3">
+            <span class="value__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+            </span>
+            <h3 class="value__title">Client satisfaction</h3>
+            <p class="value__text">Clear updates, revisions taken seriously, and a site handed over ready to deploy — not a half-finished draft.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+         ============================================================ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Contact</p>
+          <h2 class="section__title">Have a project in mind?</h2>
+          <p class="section__sub">Tell me what you’re building and I’ll come back with an honest answer on scope and timeline.</p>
+        </header>
+
+        <div class="contact reveal">
+          <div class="contact__details">
+            <h3 class="contact__name">Siddhant Sharma</h3>
+            <p class="contact__role">Frontend Developer · Shopify Developer</p>
+
+            <ul class="contact__list">
+              <li>
+                <span class="contact__label">Phone</span>
+                <a href="tel:+917807800142">+91 78078 00142</a>
+              </li>
+              <li>
+                <span class="contact__label">Email</span>
+                <a href="mailto:sharma.siddhant2504@gmail.com">sharma.siddhant2504@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact__label">Location</span>
+                <span>Mohali, Punjab — open to work</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact__actions">
+            <a class="btn btn--primary" href="tel:+917807800142">
+              Call now
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1z"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="mailto:sharma.siddhant2504@gmail.com">
+              Send an email
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/siddhant-sharma" target="_blank" rel="noopener noreferrer">
+              LinkedIn
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5.5v.01M10 19v-5.5a2.5 2.5 0 015 0V19"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/siddhant9133" target="_blank" rel="noopener noreferrer">
+              GitHub
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.3 4.3 0 00-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.3 4.3 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__name">Siddhant Sharma</p>
+        <p class="footer__role">Frontend Developer | Shopify Developer</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer__copy">© <span id="year">2026</span> Siddhant Sharma. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
